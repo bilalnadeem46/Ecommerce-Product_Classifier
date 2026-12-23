@@ -1,0 +1,19 @@
+{
+  "model_name": "Linear SVM + TF-IDF",
+  "classes": [
+    "Books",
+    "Clothing & Accessories",
+    "Electronics",
+    "Household"
+  ],
+  "accuracy": 0.9554175041110908,
+  "precision_macro": 0.9567748104345758,
+  "recall_macro": 0.9528602720125046,
+  "f1_macro": 0.954770547174008,
+  "train_rows": 21891,
+  "test_rows": 5473,
+  "trained_on": "2026-12-23",
+  "python": "3.13.14",
+  "scikit_learn": "1.8.0",
+  "nltk": "3.10.4"
+}
